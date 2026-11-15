@@ -1,0 +1,16 @@
+# dependencias
+node_modules/
+
+# compilacion de next
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# variables de entorno con claves
+.env
+.env.local
+
+# archivos del sistema
+.DS_Store
+Thumbs.db
+npm-debug.log*
