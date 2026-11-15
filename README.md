@@ -4,6 +4,10 @@ Desarrollado por [Faundezz21](https://github.com/Faundezz21).
 
 Tienda ecommerce hecha con **Next.js 15 (React 19) + TypeScript + MySQL**.
 
+<p align="center">
+  <img src="docs/captura.webp" alt="Portada de la tienda Cartgo con banners, categorías y ofertas del día" width="100%" />
+</p>
+
 ## Funcionalidades
 
 **Tienda**
@@ -71,3 +75,7 @@ uploads/products/  imágenes de productos (fotos de Unsplash)
 ```
 
 La configuración de la tienda (envío gratis, cuotas, IVA, contacto) está en `lib/config.ts`.
+
+## Licencia
+
+Distribuido bajo licencia **MIT**. Ver [`LICENSE`](LICENSE).
