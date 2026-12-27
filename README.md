@@ -1,12 +1,17 @@
 # Cartgo
 
-Desarrollado por [Faundezz21](https://github.com/Faundezz21).
+Desarrollado por [Faundezz21](https://github.com/Faundezz21) · [Portafolio](https://cfdevelopment.cl)
 
-Tienda ecommerce hecha con **Next.js 15 (React 19) + TypeScript + MySQL**.
+<p align="left">
+  <a href="https://cartgo.cfdevelopment.cl"><img src="https://img.shields.io/badge/Demo_en_vivo-cartgo.cfdevelopment.cl-E5243B?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo en vivo" /></a>
+</p>
+
+Tienda ecommerce Full Stack hecha con **Next.js 15 (React 19) + TypeScript + MySQL**, desplegada en **Vercel**.
 
 <p align="center">
   <img src="docs/captura.webp" alt="Portada de la tienda Cartgo con banners, categorías y ofertas del día" width="100%" />
 </p>
+
 
 ## Funcionalidades
 
