@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="public/logo.svg" alt="Cartgo logo" width="56" height="56" />
+</p>
+
 # Cartgo
 
 Desarrollado por [Faundezz21](https://github.com/Faundezz21) · [Portafolio](https://cfdevelopment.cl)
